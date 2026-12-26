@@ -1,111 +1,100 @@
-<div align="center">
-  <img src="https://img.shields.io/badge/Hello%2C%20I'm%20Hoang%20Manh%20Cuong-000000?style=for-the-badge&logo=starship&logoColor=white" alt="Header" />
-  <h1>🌌 Welcome to my universe!</h1>
-  <h3>Software Developer | Tech Enthusiast | Problem Solver</h3>
-  
-  <br>
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=CuongKenn&color=F700FF" alt="Profile Views" />
-  </p>
-</div>
-
----
-
-### 👨‍💻 About Me
-An IT-oriented individual with a strong interest in technology and problem-solving. Always eager to learn, improve skills, and contribute to building efficient and reliable systems.
-
-* 🎯 **Current Focus:** Crafting applications with **C#**, **Python**, and **React**.
-* 🎓 **Education:** Bachelor's Degree in International Information Technology at **Thai Nguyen University of Information and Communication Technology** (2023 - Present).
-* 🤝 **Collaborations:** Open to discussions on **AI/ML**, **Web Development**, and **Agri-Tech**.
-
----
-
-### 💼 Experience
-
-| Role | Company | Duration | Description |
-| :--- | :--- | :---: | :--- |
-| **Full Stack Developer** | Q-Tech Studio | *2025 - Present* | Develop and maintain efficient backend systems, ensuring seamless integration and reliable performance. |
-| **Manager** | Vua Tra Company | *Jul 2025 - Present* | Optimize marketing and inventory operations to boost sales and support business growth. |
-
----
-
-### 🚀 Featured Projects
-
-* **AutoVision - Industrial Defect Detection System** *(AI Engineer | Feb 2026 - Apr 2026)*
-  * Architected a real-time computer vision pipeline to automate industrial defect detection, achieving highly accurate identification of manufacturing flaws.
-  * Deployed a scalable inference engine that optimized processing speed, significantly reducing manual inspection time and enhancing overall production efficiency.
-
-* **CustomerInsight - AI Sentiment Analysis Dashboard** *(Machine Learning Developer | Nov 2025 - Dec 2025)*
-  * Developed an advanced Natural Language Processing (NLP) module to analyze large volumes of customer feedback, automatically extracting key sentiments and emerging market trends.
-  * Seamlessly integrated the machine learning model into an enterprise dashboard, providing stakeholders with actionable, real-time insights to drive data-backed marketing strategies.
-
-* **Thai Nguyen Tea Luxury Branding Web** *(Full Stack Developer | Jun 2025 - Present)*
-  * Engineered a high-end web platform showcasing "Vua Trà" as a premium agricultural treasure. 
-  * Designed luxury cinematic visual elements and fine-art gallery aesthetics to emphasize tradition, foundational roots, and long-term sustainability.
-
-* **ICTU-Open Agri** *(Backend Developer | Oct 2025 - Nov 2025)*
-  * Developed a backend system supporting an AI-driven application for plant disease detection.
-  * Delivered comprehensive management features to assist farmers in optimizing agricultural operations and monitoring crop health.
-
-* **SmartLearn - English Web** *(Backend Developer | Jul 2025 - Sep 2025)*
-  * Built a robust backend architecture for a personalized educational platform, engineering a dynamic system that adapts learning paths based on individual user proficiency.
-  * Implemented an intelligent exam proctoring module featuring biometric facial verification and real-time engagement analysis to guarantee academic integrity during assessments.
-  * Integrated automated grading engines and generative test composition systems, significantly streamlining the evaluation pipeline and content delivery process.
----
-
-### 🏆 Awards & Honors
-
-* 🥇 **First Prize** - AI Application Programming Competition (Faculty of IT, ICTU).
-* 🥈 **Second Prize** - Northern Mountainous Region Startup Competition (Organized by the U.S. Embassy).
-* 🥉 **Third Prize** - Vietnam Student Informatics Olympiad (Vietnam Informatics Association).
-* 📜 **Published Paper** - Presented at the National Scientific Conference at National Economics University (NEU).
-
----
-
-### ⚡ Tech Stack & Skills
-
-<div align="center">
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white"/>
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Machine%20Learning-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-</div>
-<br>
-<div align="center">
-    <img src="https://skillicons.dev/icons?i=cs,python,react,js,html,css,docker,nginx,mysql,git,vscode,linux&perline=12" />
-</div>
-
-* **Soft & Other Skills:** Machine Learning / Deep Learning, Marketing, Video Editing, Photography, English, Teamwork, Creative Thinking.
-
----
-
-### 📬 Connect with Me
-
-<div align="center">
-  <a href="https://github.com/cuongkenn">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<p align="center">
+  <a href="https://cuongkenn.github.io/">
+    <img width="100%" src="https://cuongkenn.github.io/cuongkenn-cover.png" alt="Hoàng Mạnh Cường · Full-stack Developer &amp; AI Engineer · Open my 3D portfolio">
   </a>
-  <a href="mailto:cuong136205@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  <a href="https://linkedin.com/in/cuongkenn">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</div>
-<div align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300"/>
-</div>
+</p>
+
+<p align="center">
+  <a href="https://cuongkenn.github.io/"><img height="25" src="https://img.shields.io/badge/Open_KennOS-BD4211?style=for-the-badge&amp;logo=gnometerminal&amp;logoColor=white" alt="Open KennOS" title="Explore my 3D portfolio"></a>
+  <a href="mailto:cuong136205@gmail.com"><img height="25" src="https://img.shields.io/badge/Email-282420?style=for-the-badge&amp;logo=gmail&amp;logoColor=FF8447" alt="Email me"></a>
+  <a href="mailto:cuong136205@gmail.com?subject=CV%20request%20for%20Hoang%20Manh%20Cuong"><img height="25" src="https://img.shields.io/badge/CV-282420?style=for-the-badge&amp;logo=readme&amp;logoColor=FF8447" alt="Request my CV by email" title="Request my CV by email"></a>
+</p>
+
+<p align="center">
+  <b>Hoàng Mạnh Cường</b> · Thái Nguyên, VN<br>
+  International IT at <b>ICTU</b> · GPA <b>3.6/4.0</b>
+</p>
+
+I build web apps and APIs with **Python**, **C#** and **TypeScript**. Two of my favorite projects start with a phone camera. One helps growers spot signs of disease on a leaf. The other extracts a pulse signal from video.
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,cs,dotnet,ts,react,nextjs,postgres,redis,docker,tensorflow,git&amp;perline=12" width="540" alt="Python, FastAPI, C#, .NET, TypeScript, React, Next.js, PostgreSQL, Redis, Docker, TensorFlow, Git">
+</p>
+
+## <img src="https://img.shields.io/badge/01-BD4211?style=flat-square" width="30" alt="01"> Selected projects
+
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <h3><a href="https://github.com/CuongKenn/ICTU-OpenAgri">OpenAgri</a></h3>
+      <p>I built field management APIs and connected a leaf disease classifier to the mobile app.</p>
+      <code>FastAPI</code> <code>TensorFlow</code>
+    </td>
+    <td valign="top" width="50%">
+      <h3><a href="https://iit.ictu.edu.vn/?p=10150">Q-Med</a></h3>
+      <p>I led app development and built a pipeline to study heart rate variability from video.</p>
+      <code>React Native</code> <code>FactorizePhys</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3><a href="https://github.com/CuongKenn/ICTU-Proteus-OS">Proteus OS</a></h3>
+      <p>We built a modular workspace where teams can track tasks and assets in real time.</p>
+      <code>Next.js</code> <code>PostGIS</code>
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/CuongKenn/EXP_SOLUTION_PW1">EXP Solution PW1</a></h3>
+      <p>I combined data from Etsy, Amazon and Google Trends to help sellers compare product ideas.</p>
+      <code>React</code> <code>n8n</code>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>Five more projects</b></summary>
+
+- **ICTU AI Judge** · Celery queues competition entries and Docker runs each submission in isolation.
+- **[Smart Learn](https://github.com/CuongKenn/EnglishWebAI)** · A backend for personalized English practice, exam monitoring and automated grading.
+- **AutoVision** · Computer vision for detecting manufacturing defects in real time.
+- **CustomerInsight** · A dashboard that tracks shifts in sentiment across customer reviews.
+- **Vua Trà** · A visual guide to the origins and traditions of Thái Nguyên tea.
+
+</details>
+
+## <img src="https://img.shields.io/badge/02-BD4211?style=flat-square" width="30" alt="02"> Team awards
+
+| Year | Team result |
+| :---: | :--- |
+| 2026 | 🥈 **Second Prize** · Proteus OS · [AI-Integrated Open Source Software Development, ICTU](https://iit.ictu.edu.vn/?p=10267) |
+| 2026 | 🥉 **Third Prize** · EXP Ecom Intelligence Platform · [Cross-Border AI Innovation Summit, Hanoi](https://iit.ictu.edu.vn/?p=10174) |
+| 2026 | 🏅 **Consolation Prize** · Proteus OS · [Vietnam Student Informatics Olympiad, Open Source](https://vfossa.vn/tin-tuc/cong-bo-ket-qua-olp-2026-khoi-thi-phan-mem-nguon-mo-804.html) |
+| 2026 | 🏅 **Consolation Prize** · Q-Med · [APISI, ACIR+ Startup Competition](https://iit.ictu.edu.vn/?p=10150) |
+| 2025 | 🥇 **First Prize** · Smart Learn · [AI Applications in Education, ICTU](https://iit.ictu.edu.vn/?p=9534) |
+| 2025 | 🥈 **Second Prize** · OpenAgri · [Northern Mountainous Region Startup Contest, TNU](https://iit.ictu.edu.vn/?p=9550) |
+| 2025 | 🥉 **Third Prize** · OpenAgri · [Vietnam Student Informatics Olympiad, Open Source](https://www.vfossa.vn/tin-tuc/cong-bo-ket-qua-phan-thi-phan-mem-nguon-mo-753.html) |
+
+## <img src="https://img.shields.io/badge/03-BD4211?style=flat-square" width="30" alt="03"> Research & events
+
+- **CITA 2026** accepted our paper on generating motifs for traditional Hmong clothing. I led the [research project at ICTU](https://repository.ictu.edu.vn/de-tai-sinh-vien/s2026-07-31/).
+- **NEU** · I presented a paper at a national conference at National Economics University.
+- **Global Healthcare Innovation Hackathon 2026** · Participant · Harvard Health Systems Innovation Lab and Phenikaa University.
+
+## <img src="https://img.shields.io/badge/04-BD4211?style=flat-square" width="30" alt="04"> Experience
+
+- **EXP Technology** · Backend Intern · July 2026<br>
+  Built the iSMART Campus backend so a QR scan opens a map, learning resource or location guide.
+- **QTech Studio** · Full-stack Developer · Joined October 2025<br>
+  Built ASP.NET Core APIs and integrated machine learning models into web applications.
+- **Vua Trà** · Manager · Joined July 2025<br>
+  Managed marketing and inventory for a Thái Nguyên tea business.
 
 ---
 
-### 🐍 Fun Fact: Commit Snake
-
-<div align="center">
-  <img src="https://github.com/CuongKenn/CuongKenn/blob/output/github-contribution-grid-snake.svg" alt="snake animation" />
-</div>
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
-</div>
+<p align="center">
+  <a href="https://cuongkenn.github.io/">
+    <img src="https://cuongkenn.github.io/kenn.svg" width="38" alt="">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=16&amp;duration=1600&amp;pause=1800&amp;color=FF955C&amp;background=24211F&amp;center=true&amp;vCenter=true&amp;width=218&amp;height=36&amp;lines=KennOS+%3E+whoami_;KennOS+%3E+projects_;KennOS+%3E+awards_;KennOS+%3E+contact_" alt="KennOS terminal · whoami, projects, awards, contact">
+  </a><br>
+  Open <a href="https://cuongkenn.github.io/">KennOS</a> and type <kbd>whoami</kbd> in Terminal.<br>
+  <a href="mailto:cuong136205@gmail.com">cuong136205@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.facebook.com/hoangg.cuongggg/">Facebook</a> &nbsp;·&nbsp; Discord <code>cuongkenn</code>
+</p>
